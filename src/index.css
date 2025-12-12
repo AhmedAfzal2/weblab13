@@ -1,0 +1,165 @@
+/* Page Layout */
+.app-container {
+  max-width: 450px;
+  margin: 40px auto;
+  padding: 20px;
+  background: #fdfdfd;
+  border-radius: 12px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+  font-family: system-ui, sans-serif;
+}
+
+/* Heading */
+.app-container h1 {
+  text-align: center;
+  margin-bottom: 24px;
+  color: #333;
+}
+
+/* Guest Form */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+form input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 15px;
+}
+
+form button {
+  padding: 10px;
+  background: #3b82f6;
+  border: none;
+  color: white;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+form button:hover {
+  background: #2563eb;
+}
+
+/* Guest List */
+.guest-list {
+  margin-top: 30px;
+}
+
+.guest-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #fafafa;
+  padding: 12px 14px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  border: 1px solid #eee;
+}
+
+.guest-info strong {
+  color: #222;
+}
+
+.confirm-btn {
+  padding: 6px 10px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  color: white;
+  font-size: 14px;
+}
+
+.confirmed {
+  background-color: #16a34a;
+}
+
+.unconfirmed {
+  background-color: #e11d48;
+}
+
+/* New Styles */
+
+.guest-item.rsvp-confirmed {
+  background-color: #f0fdf4;
+  border-color: #bbf7d0;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.actions button:not(.confirm-btn) {
+  background: transparent;
+  border: 1px solid transparent;
+  cursor: pointer;
+  font-size: 1.2rem;
+  padding: 4px 8px;
+  border-radius: 6px;
+  transition: background-color 0.2s;
+}
+
+.actions button:not(.confirm-btn):hover {
+  background-color: #e5e7eb;
+}
+
+.actions .confirm-btn {
+  font-size: 14px;
+  padding: 6px 12px;
+  color: white;
+}
+
+.actions .confirm-btn:hover {
+  opacity: 0.9;
+}
+
+/* Edit Form Styles */
+.edit-mode {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 100%;
+  padding: 4px;
+}
+
+.edit-mode input {
+  padding: 8px 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font-size: 14px;
+  outline: none;
+}
+
+.edit-mode input:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.1);
+}
+
+.edit-mode .actions {
+  justify-content: flex-end;
+}
+
+.edit-mode .actions button {
+  font-size: 14px;
+  background-color: #f3f4f6;
+  border: 1px solid #e5e7eb;
+  color: #374151;
+}
+
+.edit-mode .actions button:hover {
+  background-color: #e5e7eb;
+  border-color: #d1d5db;
+}
+
+.no-guests {
+  text-align: center;
+  color: #6b7280;
+  font-style: italic;
+  margin-top: 2rem;
+}
